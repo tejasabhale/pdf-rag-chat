@@ -26,6 +26,7 @@ env/
 
 # Chroma Vector Database
 chroma-db/
+chroma_db/
 chroma-local-db/
 chroma.sqlite3
 
